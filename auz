@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iranian Inni Cream - Cash on Delivery</title>
+  <style>
+    :root {
+      --pink: #e60073;
+      --pink-dark: #c40062;
+      --pink-soft: #fdebf3;
+      --pink-tint: #fff6fa;
+      --gold-bg: #fff9db;
+      --gold-border: #f2d45c;
+      --text: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --green: #15803d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #ffffff;
+      color: var(--text);
+      line-height: 1.45;
+      padding-bottom: 84px;
+    }
+
+    .page-shell {
+      max-width: 520px;
+      margin: 0 auto;
+      background: #ffffff;
+      min-height: 100vh;
+    }
+
+    /* Sticky Top Offer Bar */
+    .top-banner {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: linear-gradient(90deg, #ff1e7a, #d8006c);
+      color: #ffffff;
+      text-align: center;
+      padding: 9px 12px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .section-pad {
+      padding: 16px;
+    }
+
+    /* Price Offer Card */
+    .price-card {
+      background: var(--pink-tint);
+      border: 1px solid #f8c8de;
+      border-radius: 16px;
+      padding: 18px 16px;
+      margin-bottom: 14px;
+    }
+
+    .offer-label {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--pink);
+      letter-spacing: 0.6px;
+      margin-bottom: 4px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .main-price {
+      font-size: 36px;
+      font-weight: 900;
+      color: var(--pink);
+      line-height: 1;
+    }
+
+    .mrp-strike {
+      font-size: 14px;
+      color: #71717a;
+      text-decoration: line-through;
+      font-weight: 600;
+    }
+
+    .save-pill {
+      background: #dcfce7;
+      color: #15803d;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .checks-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #27272a;
+    }
+
+    /* Guarantee Card */
+    .guarantee-box {
+      background: var(--gold-bg);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+
+    .badge-7 {
+      min-width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .guarantee-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #18181b;
+      margin-bottom: 3px;
+    }
+
+    .guarantee-sub {
+      font-size: 12.5px;
+      color: #52525b;
+    }
+
+    /* Primary CTA */
+    .cta-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: linear-gradient(180deg, #ff1778, #d40068);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 800;
+      padding: 15px 18px;
+      border: none;
+      border-radius: 14px;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(212, 0, 104, 0.25);
+    }
+
+    .cta-btn:hover {
+      background: linear-gradient(180deg, #e60067, #b80059);
+    }
+
+    .cta-subnote {
+      text-align: center;
+      font-size: 12px;
+      color: #71717a;
+      margin-top: 8px;
+      margin-bottom: 16px;
+    }
+
+    /* 4 Trust Badges */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 1px solid #f1f5f9;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+      margin-bottom: 28px;
+    }
+
+    .trust-cell {
+      padding: 16px 12px;
+      text-align: center;
+      border-bottom: 1px solid #f1f5f9;
+      border-right: 1px solid #f1f5f9;
+      font-size: 13px;
+      font-weight: 700;
+      color: #27272a;
+    }
+
+    .trust-cell:nth-child(2n) {
+      border-right: none;
+    }
+
+    .trust-cell:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+
+    .trust-emoji {
+      display: block;
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+
+    /* Benefits Section */
+    .eyebrow {
+      text-align: center;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      color: var(--pink);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .heading-center {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 900;
+      color: #111827;
+      line-height: 1.25;
+      margin-bottom: 18px;
+    }
+
+    .concerns-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .concern-card {
+      background: #ffffff;
+      border: 1px solid #f1f5f9;
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      margin-bottom: 10px;
+      background: var(--pink-soft);
+    }
+
+    .concern-card h3 {
+      font-size: 14px;
+      font-weight: 800;
+      color: #18181b;
+      margin-bottom: 5px;
+    }
+
+    .concern-card p {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    /* How to Use Steps */
+    .routine-box {
+      background: #ffffff;
+      border: 1px solid #f3e8ee;
+      border-radius: 18px;
+      padding: 20px 16px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+      margin-bottom: 28px;
+    }
+
+    .step-card {
+      background: #fff7fa;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--pink);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+    }
+
+    .step-card h3 {
+      font-size: 15px;
+      font-weight: 800;
+      color: #18181b;
+      margin-bottom: 4px;
+    }
+
+    .step-card p {
+      font-size: 13px;
+      color: #3f3f46;
+    }
+
+    .tip-text {
+      text-align: center;
+      font-size: 12px;
+      color: #71717a;
+      margin-top: 8px;
+    }
+
+    /* Order Form Card */
+    .order-wrap {
+      border: 1.5px solid #f5c2d9;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #ffffff;
+      box-shadow: 0 8px 24px rgba(230, 0, 115, 0.08);
+      margin-bottom: 28px;
+    }
+
+    .order-header {
+      background: linear-gradient(135deg, #ff1778, #cc0062);
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 16px;
+    }
+
+    .order-header h2 {
+      font-size: 21px;
+      font-weight: 900;
+      margin-bottom: 5px;
+    }
+
+    .order-header p {
+      font-size: 12.5px;
+      opacity: 0.95;
+    }
+
+    .order-body {
+      padding: 16px;
+    }
+
+    .summary-box {
+      background: #fafafa;
+      border: 1px solid #ececef;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .summary-title {
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: #18181b;
+    }
+
+    .item-preview {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #e4e4e7;
+      margin-bottom: 10px;
+    }
+
+    .jar-thumb {
+      width: 54px;
+      height: 54px;
+      border: 1px solid #e4e4e7;
+      border-radius: 10px;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .jar-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .sum-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: #3f3f46;
+      padding: 4px 0;
+    }
+
+    .sum-line .free {
+      color: var(--green);
+      font-weight: 800;
+    }
+
+    .sum-line .save {
+      color: var(--green);
+      font-weight: 800;
+    }
+
+    .cod-info-banner {
+      background: #fff7fa;
+      border: 1px solid #f9cbd9;
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 16px;
+      font-size: 12.5px;
+      color: #27272a;
+    }
+
+    .cod-top {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 800;
+      font-size: 15px;
+      margin-bottom: 8px;
+      color: #18181b;
+    }
+
+    .cod-top span:last-child {
+      color: var(--pink);
+    }
+
+    .cod-info-banner ul {
+      list-style: none;
+    }
+
+    .cod-info-banner li {
+      margin-bottom: 4px;
+    }
+
+    .field {
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: #18181b;
+      margin-bottom: 6px;
+    }
+
+    .req {
+      color: var(--pink);
+    }
+
+    .field input,
+    .field textarea,
+    .field select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1.5px solid #d4d4d8;
+      border-radius: 10px;
+      font-size: 14px;
+      color: #18181b;
+      background: #ffffff;
+    }
+
+    .field input:focus,
+    .field textarea:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--pink);
+    }
+
+    .phone-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .phone-prefix {
+      background: #f4f4f5;
+      border: 1.5px solid #d4d4d8;
+      border-radius: 10px;
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      font-weight: 700;
+      font-size: 14px;
+      color: #3f3f46;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .qty-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .qty-btn {
+      padding: 10px 8px;
+      border: 1.5px solid #d4d4d8;
+      border-radius: 10px;
+      background: #ffffff;
+      font-weight: 800;
+      font-size: 13px;
+      color: #27272a;
+      cursor: pointer;
+    }
+
+    .qty-btn.active {
+      border-color: var(--pink);
+      color: var(--pink);
+      background: #fff5fa;
+    }
+
+    .cod-confirm-box {
+      background: #ecfdf5;
+      border: 1.5px solid #6ee7b7;
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 12.5px;
+      color: #065f46;
+      font-weight: 600;
+    }
+
+    .consent-note {
+      text-align: center;
+      font-size: 11.5px;
+      color: #71717a;
+      margin-top: 10px;
+    }
+
+    /* FAQ Section */
+    .faq-wrap {
+      background: #fceef3;
+      border-radius: 18px;
+      padding: 22px 14px;
+      margin-bottom: 22px;
+    }
+
+    .faq-heading {
+      text-align: center;
+      font-size: 22px;
+      font-weight: 900;
+      color: #18181b;
+      margin-bottom: 16px;
+    }
+
+    .faq-item {
+      background: #ffffff;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      border: 1px solid #f7d8e4;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 14px 16px;
+      text-align: left;
+      font-size: 14px;
+      font-weight: 700;
+      color: #18181b;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-plus {
+      color: var(--pink);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 16px 14px;
+      font-size: 13px;
+      color: #3f3f46;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    .faq-item.open .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    /* Bottom Closing Banner */
+    .closing-banner {
+      background: linear-gradient(90deg, #e60073, #b8005c);
+      color: #ffffff;
+      text-align: center;
+      padding: 18px 14px;
+      border-radius: 14px;
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    /* Sticky Bottom Bar */
+    .sticky-footer {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      background: #ffffff;
+      border-top: 1px solid #e4e4e7;
+      padding: 10px 14px;
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .sticky-inner {
+      max-width: 520px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sticky-price-top {
+      font-size: 11px;
+      color: #71717a;
+      text-decoration: line-through;
+    }
+
+    .sticky-price-sub {
+      font-size: 11px;
+      color: #71717a;
+      text-decoration: none;
+      margin-left: 3px;
+    }
+
+    .sticky-price-main {
+      font-size: 21px;
+      font-weight: 900;
+      color: var(--pink);
+      line-height: 1.1;
+    }
+
+    .sticky-order-btn {
+      flex: 1;
+      max-width: 240px;
+      text-align: center;
+      text-decoration: none;
+      background: linear-gradient(180deg, #ff1778, #d40068);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      padding: 12px 16px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Top Offer Strip -->
+    <div class="top-banner">
+      🔥 SPECIAL OFFER: MRP ₹2,020 → NOW ₹1,600 ONLY | FREE HOME DELIVERY + COD
+    </div>
+
+    <div class="section-pad">
+      <!-- Offer Price Card -->
+      <div class="price-card">
+        <div class="offer-label">OFFER PRICE</div>
+        <div class="price-row">
+          <span class="main-price">₹1,600</span>
+          <span class="mrp-strike">MRP ₹2,020</span>
+          <span class="save-pill">21% OFF · Save ₹420</span>
+        </div>
+        <div class="checks-grid">
+          <div>✅ Free Home Delivery</div>
+          <div>✅ Cash on Delivery</div>
+          <div>✅ Pay when it arrives</div>
+        </div>
+      </div>
+
+      <!-- 7-Day Guarantee Card -->
+      <div class="guarantee-box">
+        <div class="badge-7">7</div>
+        <div>
+          <div class="guarantee-title">Official 7-Day Guarantee Card Inside Every Box</div>
+          <div class="guarantee-sub">Visible difference within one week of regular night-time use - that's our promise.</div>
+        </div>
+      </div>
+
+      <!-- Hero CTA -->
+      <a href="#order-section" class="cta-btn">Order Now - Cash on Delivery →</a>
+      <div class="cta-subnote">No advance payment · Delivered to your doorstep</div>
+
+      <!-- 4 Trust Badges -->
+      <div class="trust-grid">
+        <div class="trust-cell"><span class="trust-emoji">🚚</span>Free Delivery</div>
+        <div class="trust-cell"><span class="trust-emoji">💵</span>Cash on Delivery</div>
+        <div class="trust-cell"><span class="trust-emoji">🛡️</span>100% Original</div>
+        <div class="trust-cell"><span class="trust-emoji">👫</span>For Men &amp; Women</div>
+      </div>
+
+      <!-- Why Inni Cream -->
+      <div class="eyebrow">WHY INNI CREAM</div>
+      <h2 class="heading-center">One Jar. Six Skin Concerns Handled.</h2>
+
+      <div class="concerns-grid">
+        <div class="concern-card">
+          <div class="icon-box">✨</div>
+          <h3>Removes Freckles</h3>
+          <p>Helps fade stubborn freckles and pigmentation patches.</p>
+        </div>
+        <div class="concern-card">
+          <div class="icon-box">🫧</div>
+          <h3>Clears Blackheads</h3>
+          <p>Targets clogged pores on the nose, chin and cheeks.</p>
+        </div>
+        <div class="concern-card">
+          <div class="icon-box">🎨</div>
+          <h3>Evens Skin Tone</h3>
+          <p>Works towards a smoother, more uniform complexion.</p>
+        </div>
+        <div class="concern-card">
+          <div class="icon-box">🎯</div>
+          <h3>Dark Spot Care</h3>
+          <p>Helps lighten dark spots and old marks (daag).</p>
+        </div>
+        <div class="concern-card">
+          <div class="icon-box">🌸</div>
+          <h3>Soft &amp; Glowing</h3>
+          <p>Leaves skin feeling soft, fresh and naturally radiant.</p>
+        </div>
+        <div class="concern-card">
+          <div class="icon-box">👫</div>
+          <h3>Men &amp; Ladies</h3>
+          <p>One formula suitable for both men and women.</p>
+        </div>
+      </div>
+
+      <!-- How to Use in 3 Easy Steps -->
+      <div class="routine-box">
+        <div class="eyebrow">SIMPLE NIGHT ROUTINE</div>
+        <h2 class="heading-center">How to Use in 3 Easy Steps</h2>
+
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Cleanse</h3>
+          <p>Wash your face with a mild face wash at night and pat dry.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Apply a Thin Layer</h3>
+          <p>Take a small amount and gently apply on the affected areas before sleeping.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Wash in the Morning</h3>
+          <p>Rinse with normal water. Use sunscreen during the day for best results.</p>
+        </div>
+
+        <div class="tip-text">Tip: Do a small patch test behind the ear before first use. Avoid contact with eyes.</div>
+      </div>
+
+      <!-- Order Form Section -->
+      <div id="order-section" class="order-wrap">
+        <div class="order-header">
+          <h2>Place Your Order - Pay on Delivery</h2>
+          <p>Fill in your details. Our team will call you to confirm your order.</p>
+        </div>
+
+        <div class="order-body">
+          <div class="summary-box">
+            <div class="summary-title">Order Summary</div>
+            <div class="item-preview">
+              <div class="jar-thumb">
+                <img src="88254.jpg" alt="Iranian Inni Cream" />
+              </div>
+              <div>
+                <div style="font-weight: 800; font-size: 14px;">Iranian Inni Cream</div>
+                <div style="font-size: 12px; color: #71717a;">₹1,600 per jar · <span style="text-decoration: line-through;">₹2,020</span></div>
+              </div>
+            </div>
+
+            <div class="sum-line">
+              <span>Quantity</span>
+              <strong id="summaryQtyText">1 jar</strong>
+            </div>
+            <div class="sum-line">
+              <span>Subtotal</span>
+              <strong id="summarySubtotal">₹1,600</strong>
+            </div>
+            <div class="sum-line">
+              <span>Delivery</span>
+              <span class="free">FREE</span>
+            </div>
+            <div class="sum-line">
+              <span>You save</span>
+              <span class="save" id="summarySave">₹420</span>
+            </div>
+          </div>
+
+          <div class="cod-info-banner">
+            <div class="cod-top">
+              <span>Pay on Delivery</span>
+              <span id="codHeaderPrice">₹1,600</span>
+            </div>
+            <ul>
+              <li>🔒 Your details are used only to deliver your order</li>
+              <li>📞 Confirmation call before dispatch</li>
+              <li>🎁 7-Day Guarantee Card included</li>
+            </ul>
+          </div>
+
+          <form id="whatsappOrderForm" onsubmit="submitWhatsAppOrder(event)">
+            <div class="field">
+              <label for="fullName">Full Name <span class="req">*</span></label>
+              <input type="text" id="fullName" required placeholder="e.g. Priya Sharma" />
+            </div>
+
+            <div class="field">
+              <label for="mobile">Mobile Number <span class="req">*</span></label>
+              <div class="phone-row">
+                <div class="phone-prefix">+91</div>
+                <input type="tel" id="mobile" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="address">Full Address <span class="req">*</span></label>
+              <textarea id="address" rows="3" required placeholder="House no., street, area, landmark"></textarea>
+            </div>
+
+            <div class="two-col">
+              <div class="field">
+                <label for="city">City <span class="req">*</span></label>
+                <input type="text" id="city" required placeholder="City" />
+              </div>
+              <div class="field">
+                <label for="pincode">Pincode <span class="req">*</span></label>
+                <input type="text" id="pincode" required pattern="[0-9]{6}" maxlength="6" placeholder="6 digits" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="state">State <span class="req">*</span></label>
+              <select id="state" required>
+                <option value="">Select your state</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="Bihar">Bihar</option>
+                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                <option value="Rajasthan">Rajasthan</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="West Bengal">West Bengal</option>
+                <option value="Jharkhand">Jharkhand</option>
+                <option value="Chhattisgarh">Chhattisgarh</option>
+                <option value="Haryana">Haryana</option>
+                <option value="Punjab">Punjab</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Quantity</label>
+              <div class="qty-pills">
+                <button type="button" class="qty-btn active" data-qty="1" onclick="selectQty(1, this)">1 Jar</button>
+                <button type="button" class="qty-btn" data-qty="2" onclick="selectQty(2, this)">2 Jars</button>
+                <button type="button" class="qty-btn" data-qty="3" onclick="selectQty(3, this)">3 Jars</button>
+              </div>
+            </div>
+
+            <div class="cod-confirm-box">
+              <span>🟢</span>
+              <span>Cash on Delivery - pay when you receive it</span>
+            </div>
+
+            <button type="submit" class="cta-btn" id="submitOrderBtn">Confirm My Order - ₹1,600</button>
+            <div class="consent-note">By ordering you agree to receive a confirmation call on the number above.</div>
+          </form>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <div class="faq-wrap">
+        <h2 class="faq-heading">Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span>How soon will I see results?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">
+            Regular daily night-time use ke saath aksar 7 se 14 din mein skin clarity aur spots mein noticeable farq dikhne lagta hai; results skin type aur consistency par depend karte hain.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span>Can men use Iranian Inni Cream?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">
+            Haan, men aur women dono is cream ka istemal kar sakte hain.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span>How does Cash on Delivery work?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">
+            Form submit karke WhatsApp par order bhejein. Dispatch se pehle confirmation call aati hai aur delivery ke waqt cash payment dena hota hai.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span>Is delivery really free?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">
+            Haan, sabhi orders par free home delivery available hai; koi extra shipping charge nahi liya jata.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span>What is the Guarantee Card?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">
+            Har box ke saath 7-Day Guarantee Card aata hai jo product authenticity aur quality promise ko darshata hai.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span>Is it safe for sensitive skin?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">
+            Pehle use se pehle kaan ke peeche ya jawline par thodi si cream laga kar 24-hour patch test zaroor karein; irritation hone par use na karein.
+          </div>
+        </div>
+      </div>
+
+      <div class="closing-banner">Clear Skin Starts Tonight</div>
+    </div>
+  </div>
+
+  <!-- Sticky Bottom Bar -->
+  <div class="sticky-footer">
+    <div class="sticky-inner">
+      <div>
+        <div class="sticky-price-top">₹2,020<span class="sticky-price-sub">· Free COD</span></div>
+        <div class="sticky-price-main" id="stickyPrice">₹1,600</div>
+      </div>
+      <a href="#order-section" class="sticky-order-btn" id="stickyOrderBtn">Order Now →</a>
+    </div>
+  </div>
+
+  <script>
+    var selectedQty = 1;
+    var unitPrice = 1600;
+    var unitMrp = 2020;
+
+    function formatINR(num) {
+      return "₹" + num.toLocaleString("en-IN");
+    }
+
+    function selectQty(qty, btnEl) {
+      selectedQty = qty;
+      var buttons = document.querySelectorAll(".qty-btn");
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove("active");
+      }
+      if (btnEl) {
+        btnEl.classList.add("active");
+      }
+
+      var totalPrice = unitPrice * qty;
+      var totalMrp = unitMrp * qty;
+      var totalSave = totalMrp - totalPrice;
+
+      document.getElementById("summaryQtyText").textContent = qty === 1 ? "1 jar" : qty + " jars";
+      document.getElementById("summarySubtotal").textContent = formatINR(totalPrice);
+      document.getElementById("summarySave").textContent = formatINR(totalSave);
+      document.getElementById("codHeaderPrice").textContent = formatINR(totalPrice);
+      document.getElementById("submitOrderBtn").textContent = "Confirm My Order - " + formatINR(totalPrice);
+      document.getElementById("stickyPrice").textContent = formatINR(totalPrice);
+    }
+
+    function toggleFaq(btn) {
+      var item = btn.parentElement;
+      item.classList.toggle("open");
+    }
+
+    function submitWhatsAppOrder(event) {
+      event.preventDefault();
+
+      var whatsappNumber = "918299208153";
+      var fullName = document.getElementById("fullName").value.trim();
+      var mobile = document.getElementById("mobile").value.trim();
+      var address = document.getElementById("address").value.trim();
+      var city = document.getElementById("city").value.trim();
+      var pincode = document.getElementById("pincode").value.trim();
+      var state = document.getElementById("state").value;
+      var totalAmount = unitPrice * selectedQty;
+      var jarLabel = selectedQty === 1 ? "1 Jar" : selectedQty + " Jars";
+
+      var message =
+        "*NEW COD ORDER - IRANIAN INNI CREAM*\n\n" +
+        "*Name:* " + fullName + "\n" +
+        "*Mobile:* +91 " + mobile + "\n" +
+        "*Quantity:* " + jarLabel + "\n" +
+        "*Total Amount:* ₹" + totalAmount.toLocaleString("en-IN") + " (Free Delivery - COD)\n" +
+        "*Address:* " + address + "\n" +
+        "*City:* " + city + "\n" +
+        "*Pincode:* " + pincode + "\n" +
+        "*State:* " + state;
+
+      var waUrl = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
+      window.open(waUrl, "_blank");
+    }
+  </script>
+</body>
+</html>
